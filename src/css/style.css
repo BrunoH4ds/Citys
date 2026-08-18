@@ -1,0 +1,350 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #ffffff;
+  color: #000000;
+}
+
+a {
+  text-decoration: none;
+  color: #ffffff;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+#navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background-color: #000000;
+  color: #ffffff;
+
+  padding: 1.5rem 2rem;
+  border-radius: 0 0 0.8rem 0.8rem;
+
+  position: fixed;
+  width: 100%;
+  z-index: 9999;
+}
+
+#navbar .logo {
+  font-weight: 700;
+  letter-spacing: 0.05rem;
+  color: #ffffff;
+}
+
+#navbar ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+#navbar a {
+  color: #000000;
+  font-weight: 600;
+  text-decoration: none;
+
+  background-color: #ffffff;
+
+  padding: 0.5rem 1rem;
+  border-radius: 100rem;
+
+  transition: 0.3s;
+}
+
+#navbar a:hover {
+  color: #ffffff;
+  background-color: #ed1c2e;
+}
+
+/* =========================
+   HERO
+========================= */
+
+#hero {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)),
+    url("https://wallpapers.com/images/hd/futuristic-city-background-z8zja2d6jzgsw8wf.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  color: #ffffff;
+
+  height: 100dvh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  padding: 2rem;
+
+  border-radius: 0 0 1rem 1rem;
+
+  gap: 20px;
+}
+
+#hero .title {
+  font-size: 3rem;
+  text-align: center;
+  font-weight: 700;
+}
+
+#hero .description {
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+.btn {
+  background-color: #ed1c2e;
+  color: #ffffff;
+
+  padding: 0.7rem 1.5rem;
+
+  font-size: 1.2rem;
+  border-radius: 100rem;
+
+  font-weight: 600;
+
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+
+.container {
+  margin: 2rem 4rem;
+}
+
+/* =========================
+   CITY
+========================= */
+
+.city {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+.city .content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+
+.city .title {
+  font-size: 2.5rem;
+  color: #000000;
+}
+
+.city .description {
+  font-size: 1.25rem;
+  color: #1a1a1a;
+}
+
+.city .demonstration {
+  flex: 1;
+  max-width: 500px;
+}
+
+.city .demonstration img {
+  width: 100%;
+  height: 350px;
+
+  object-fit: cover;
+
+  border-radius: 20px;
+
+  display: block;
+}
+
+.reverse {
+  flex-direction: row-reverse;
+}
+
+/* =========================
+   SOBRE
+========================= */
+
+.about {
+  background-color: #000000;
+
+  padding: 5rem;
+
+  color: #ffffff;
+}
+
+.about .title {
+  margin-bottom: 20px;
+
+  font-size: 2.5rem;
+
+  color: #ed1c2e;
+}
+
+.about .description {
+  max-width: 750px;
+
+  margin: 0 auto;
+
+  font-size: 1.05rem;
+
+  line-height: 1.8;
+
+  text-align: justify;
+
+  color: #ffffff;
+}
+
+/* =========================
+   CONTATO
+========================= */
+
+.contact {
+  background-color: #1a1a1a;
+
+  padding: 5rem;
+
+  color: #ffffff;
+}
+
+.contact .title {
+  font-size: 2.5rem;
+
+  color: #ed1c2e;
+}
+
+.contact .content {
+  margin-top: 50px;
+
+  min-width: 250px;
+
+  padding: 25px;
+
+  text-align: center;
+
+  background: #ffffff;
+
+  border-radius: 15px;
+
+  color: #000000;
+}
+
+.contact .content h3 {
+  margin-bottom: 10px;
+
+  font-size: 1.5rem;
+
+  color: #000000;
+}
+
+.contact .content p {
+  color: #1a1a1a;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+  width: 100%;
+
+  padding: 50px 8%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 50px;
+
+  background: #000000;
+
+  margin-top: 1rem;
+
+  border-radius: 1rem 1rem 0 0;
+
+  color: #ffffff;
+}
+
+footer .logo {
+  font-size: 1.5rem;
+
+  letter-spacing: 0.05rem;
+
+  font-weight: bold;
+
+  color: #ffffff;
+}
+
+footer .content {
+  display: flex;
+  flex-direction: column;
+
+  align-items: flex-start;
+}
+
+footer .title {
+  margin-bottom: 15px;
+
+  font-size: 1.1rem;
+
+  color: #ed1c2e;
+}
+
+/* =========================
+   LINKS DO FOOTER
+========================= */
+
+.footer-shortcut {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 30px;
+}
+
+.footer-shortcut li {
+  list-style: none;
+}
+
+.footer-btn {
+  text-align: center;
+  width: 100%;
+  color: #ffffff;
+
+  transition: 0.3s;
+}
+
+.footer-btn:hover {
+  color: #ed1c2e;
+}
+
+@media (max-width: 768px) {
+  .container {
+    margin: 2rem 4rem;
+  }
+}
