@@ -32,7 +32,7 @@ a {
   background-color: #000000;
   color: #ffffff;
 
-  padding: 1.5rem 2rem;
+  padding: 1rem 1.5rem;
   border-radius: 0 0 0.8rem 0.8rem;
 
   position: fixed;
@@ -40,10 +40,8 @@ a {
   z-index: 9999;
 }
 
-#navbar .logo {
-  font-weight: 700;
-  letter-spacing: 0.05rem;
-  color: #ffffff;
+#navbar .logo img {
+  height: 5rem;
 }
 
 #navbar ul {
@@ -135,6 +133,9 @@ a {
 
 .container {
   margin: 2rem 4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
 }
 
 /* =========================
@@ -277,7 +278,7 @@ footer {
 
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: space-around;
 
   gap: 50px;
 
@@ -290,14 +291,8 @@ footer {
   color: #ffffff;
 }
 
-footer .logo {
-  font-size: 1.5rem;
-
-  letter-spacing: 0.05rem;
-
-  font-weight: bold;
-
-  color: #ffffff;
+footer .logo img {
+  height: 250px;
 }
 
 footer .content {
@@ -346,5 +341,28 @@ footer .title {
 @media (max-width: 768px) {
   .container {
     margin: 2rem 4rem;
+    gap: 50px;
+  }
+  .city {
+    flex-direction: column;
+    gap: 25px;
+  }
+  .reverse {
+    flex-direction: none;
+  }
+}
+
+@media (max-width: 550px) {
+  #navbar {
+    flex-direction: column;
+    padding: 2rem 1.5rem;
+    gap: 20px;
+  }
+  #navbar .logo img {
+    display: none;
+    height: 5rem;
+  }
+  footer{
+    flex-direction: column;
   }
 }
